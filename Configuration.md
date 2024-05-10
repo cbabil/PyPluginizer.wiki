@@ -1,0 +1,1 @@
+Pygluninizer uses a yaml structured configuration file.
