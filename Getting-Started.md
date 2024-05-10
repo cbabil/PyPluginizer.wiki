@@ -1,4 +1,4 @@
-## Prerequisites
+### Prerequisites
 Before installing PyPluginizer, ensure that you have the following prerequisites met:
 
 * Python: PyPluginizer requires Python 3.6 or higher to run. Make sure Python is installed on your system.
