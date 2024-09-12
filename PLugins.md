@@ -4,7 +4,7 @@ PyPluginizer organizes plugins into core and user-specific categories, providing
 
 ## Plugin Structure
 
-```
+```bash
 PyPluginizer/
 │
 ├── src/
