@@ -3,7 +3,8 @@ The configuration.yml file serves as the main configuration for PyPluginizer. Th
 
 File structure
 
-`app:
+```yaml
+ app:
   name: "PyPluginizer"
   description: "A Plugin framework written in python"
 
@@ -23,7 +24,7 @@ File structure
   # Hooks
   hooks:
     directory: ./src/hooks
-`
+```
 
 Detailed Breakdown
 1. Application Metadata
