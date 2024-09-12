@@ -1,5 +1,3 @@
-Plugins Guide
-
 PyPluginizer organizes plugins into core and user-specific categories, providing flexibility for customization.
 
 ## Plugin Structure
