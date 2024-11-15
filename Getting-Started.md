@@ -9,6 +9,7 @@ To install PyPluginizer, you'll need to checkout the source and create a virtual
 
 ```
 $ git clone https://github.com/cbabil/PyPluginizer.git
+$ cd PyPluginizer
 $ make venv
 $ source .venv/bin/activate
 $ make setup
